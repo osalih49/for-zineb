@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A letter for Zineb</title>
+<meta name="claude:search" content="A sealed, period-drama style love letter. The reader tears open a parchment envelope with a wax seal, and a handwritten-style letter slides out while rose petals fall. Like a love letter from a Regency romance film.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ecd9d2,#1f1518);--ink:light-dark(#4a2e1a,#f1e4d6);--soft:light-dark(#7a5a48,#c9b2a3);--paper:#efe3c8;--paper2:#e6d5b3;--edge:#c9b48f;--seal:#8e2a2a;--brown:#3b2414}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'IM Fell English',Georgia,serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#stage{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px;transition:opacity 1s}
+#stage h1{font:400 clamp(34px,8vw,52px)/1.05 'Pinyon Script',cursive;margin:0 0 6px;text-align:center}
+#stage .sub{color:var(--soft);margin:0 0 56px;font-style:italic;text-align:center}
+.wrap{position:relative;width:min(86vw,440px)}
+.env{position:relative;width:100%;aspect-ratio:1.62}
+.paper{background:var(--paper);border:1px solid var(--edge);border-radius:3px}
+#peek{position:absolute;left:5%;right:5%;top:6%;height:88%;padding:6% 7%;transition:transform 1.5s cubic-bezier(.2,.8,.2,1)}
+#peek p{font:30px/1 'Pinyon Script',cursive;color:var(--brown);margin:0 0 14px}
+#peek i{display:block;height:1px;background:var(--edge);margin:14px 0}
+.front{position:absolute;inset:0;background:var(--paper2)}
+.front svg{position:absolute;inset:0;width:100%;height:100%}
+.seal{position:absolute;left:50%;top:57%;transform:translate(-50%,-50%);width:17%;aspect-ratio:1;border-radius:50%;background:var(--seal);border:3px solid #6e1e1e;display:grid;place-items:center}
+.seal span{font:clamp(22px,6vw,32px)/1 'Pinyon Script',cursive;color:#d48a8a;margin-top:4px}
+.to{position:absolute;bottom:8%;left:0;right:0;text-align:center;font:clamp(22px,6vw,28px)/1 'Pinyon Script',cursive;color:var(--brown);margin:0}
+#strip{position:absolute;left:0;right:0;top:0;height:13%;cursor:grab;touch-action:none;z-index:5}
+#torn{position:absolute;left:0;top:0;height:100%;width:0;background:var(--paper2);border:1px solid var(--edge);border-bottom:0;transform-origin:right bottom}
+#strip .dots{position:absolute;left:3%;right:3%;bottom:2px;border-top:1.5px dashed #a88f66}
+.quill{position:absolute;right:-14%;bottom:-6%;width:24%;transform-origin:50% 96%;animation:sway 5s ease-in-out infinite;pointer-events:none}
+@keyframes sway{0%,100%{transform:rotate(16deg)}50%{transform:rotate(21deg)}}
+#hint{margin:40px 0 0;color:var(--soft);font-style:italic;text-align:center;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.45}}
+</style>
+<main id="stage">
+<h1>For Zineb</h1>
+<p class="sub">Sealed with care, from many miles away</p>
+<div class="wrap">
+<div class="env" id="env">
+<div id="peek" class="paper"><p>Zineb,</p><i></i><i style="width:85%"></i><i style="width:70%"></i></div>
+<div class="front paper">
+<svg viewBox="0 0 420 260" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 260 L210 140 L420 260" fill="none" stroke="#c9b48f"/>
+<path d="M0 34 L210 150 L420 34" fill="#ddc9a2" stroke="#c9b48f"/>
+</svg>
+<div class="seal"><span>Z</span></div>
+<p class="to">To my dearest</p>
+</div>
+<div id="strip" role="button" tabindex="0" aria-label="Tear open the envelope"><div id="torn"></div><div class="dots"></div></div>
+</div>
+<svg class="quill" viewBox="0 0 70 260" aria-hidden="true">
+<path d="M35 252 L37 30" stroke="#6b5236" stroke-width="2"/>
+<path d="M37 30 C60 50 62 110 40 190 C30 140 28 80 37 30Z" fill="#f4eee2" stroke="#bba889"/>
+<path d="M37 30 C14 60 12 120 36 200 C40 140 42 80 37 30Z" fill="#e9e0cf" stroke="#bba889"/>
+<path d="M37 60 L52 80 M37 90 L55 108 M37 120 L54 138 M37 75 L20 95 M37 105 L18 125 M37 135 L22 152" stroke="#cbbb9c" stroke-width=".8"/>
+<path d="M33 246 L35 258 L37 246Z" fill="#2c2c2a"/>
+</svg>
+</div>
+<p id="hint">Run your finger along the dotted line to tear it open</p>
+</main>
+
+<style>
+#read{display:none;padding:48px 16px 80px;justify-content:center}
+.letter{width:min(100%,600px);padding:clamp(28px,7vw,56px);color:var(--brown);font-size:clamp(17px,4.4vw,19px);line-height:1.8;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.letter .ln{opacity:0;transform:translateY(10px);transition:opacity 1.2s,transform 1.2s;margin:0 0 1.1em}
+.letter .ln.on{opacity:1;transform:none}
+.letter .hello{font:clamp(38px,10vw,50px)/1.1 'Pinyon Script',cursive;margin-bottom:.6em}
+.letter .sign{font:clamp(32px,9vw,42px)/1.1 'Pinyon Script',cursive;margin:0}
+.letter em{font-style:italic}
+.again{display:block;margin:28px auto 0;font:inherit;font-size:16px;color:var(--ink);background:none;border:1px solid var(--soft);border-radius:999px;padding:10px 22px;min-height:44px;cursor:pointer}
+.petal{position:fixed;top:-30px;width:14px;height:11px;border-radius:70% 0 70% 0;pointer-events:none;z-index:20;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--r))}}
+</style>
+<section id="read">
+<div>
+<article class="letter paper" id="letter">
+<p class="ln hello">Zineb,</p>
+<p class="ln">We are so many miles apart, and I keep asking myself how I can show you what I feel. How do I put all of it into words?</p>
+<p class="ln">Sometimes life limits us. Getting to you feels like climbing a mountain, with one obstacle after another in the way. But patience and trust are what keep me climbing, because I know who is waiting for me at the top.</p>
+<p class="ln">I want you to know how much you mean to me. You mean the world to me, and you make me so happy. Even on my longest days, one message from you changes everything.</p>
+<p class="ln">I'm so proud of you for everything you do. The way you care for people. The way you hold yourself high. The beautiful soul you carry everywhere you go. Even from across the ocean, I can feel it.</p>
+<p class="ln">On the hard days, come back and read this again. You are stronger than you know, and you are never alone in this. Someone far away is thinking of you, smiling because of you, and counting the days.</p>
+<p class="ln">I couldn't help making something to keep you holding on until we are officially together. Until then, keep this close.</p>
+<p class="ln"><em>Yours truly,</em></p>
+<p class="ln sign">Omar</p>
+</article>
+<button class="again" id="again">Seal it again</button>
+</div>
+</section>
+
+<script>
+{
+const strip=document.getElementById('strip'),torn=document.getElementById('torn'),peek=document.getElementById('peek'),stage=document.getElementById('stage'),read=document.getElementById('read'),hint=document.getElementById('hint');
+let p=0,down=false,moved=false,done=false,ac=null,lastSnd=0;
+const pts=['0% 0%','100% 0%'];for(let i=20;i>=0;i--)pts.push(i*5+'% '+(i%2?'72%':'100%'));
+torn.style.clipPath='polygon('+pts.join(',')+')';
+function rip(len,vol){
+  try{
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    const n=Math.floor(ac.sampleRate*len),b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);
+    for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(Math.random()<.35?1:.25)*(1-i/n);
+    const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();
+    f.type='bandpass';f.frequency.value=2200+Math.random()*1800;f.Q.value=.7;g.gain.value=vol;
+    s.buffer=b;s.connect(f).connect(g).connect(ac.destination);s.start();
+  }catch(e){}
+}
+function set(v){
+  if(done)return;
+  const np=Math.min(1,Math.max(p,v));
+  if(np-lastSnd>.06){rip(.09,.5);lastSnd=np}
+  p=np;torn.style.width=p*100+'%';torn.style.transform='rotate('+(-p*6)+'deg) translateY('+(-p*6)+'px)';
+  if(p>=.9)open();
+}
+const x=e=>{const r=strip.getBoundingClientRect();return(e.clientX-r.left)/r.width};
+strip.addEventListener('pointerdown',e=>{down=true;moved=false;strip.setPointerCapture(e.pointerId)});
+strip.addEventListener('pointermove',e=>{if(down&&x(e)>p-.05){moved=true;set(x(e))}});
+strip.addEventListener('pointerup',()=>{down=false;if(!moved)set(p+.34)});
+strip.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();set(p+.34)}});
+function petals(){
+  const c=['#d4537e','#ed93b1','#f4c0d1','#c94f5f','#f0997b'];
+  for(let i=0;i<36;i++){
+    const el=document.createElement('div');el.className='petal';
+    el.style.left=Math.random()*100+'vw';el.style.background=c[i%c.length];
+    el.style.setProperty('--dx',(Math.random()*160-80)+'px');el.style.setProperty('--r',(Math.random()*720-360)+'deg');
+    el.style.animationDuration=(5+Math.random()*5)+'s';el.style.animationDelay=Math.random()*3+'s';
+    document.body.appendChild(el);setTimeout(()=>el.remove(),14000);
+  }
+}
+function open(){
+  done=true;rip(.45,.7);hint.style.visibility='hidden';
+  torn.style.transition='transform 1s, opacity 1s';torn.style.width='100%';
+  torn.style.transform='translate(-60px,-160px) rotate(-28deg)';torn.style.opacity=0;
+  setTimeout(()=>{peek.style.transform='translateY(-75%)'},500);
+  setTimeout(()=>{stage.style.opacity=0},1900);
+  setTimeout(()=>{
+    stage.style.display='none';read.style.display='flex';scrollTo(0,0);petals();
+    document.querySelectorAll('.ln').forEach((l,i)=>setTimeout(()=>l.classList.add('on'),300+i*1300));
+  },2800);
+}
+document.getElementById('again').addEventListener('click',()=>{
+  p=0;lastSnd=0;done=false;torn.style.transition='none';torn.style.opacity=1;torn.style.width='0';torn.style.transform='none';
+  peek.style.transform='none';read.style.display='none';stage.style.display='flex';hint.style.visibility='visible';
+  document.querySelectorAll('.ln').forEach(l=>l.classList.remove('on'));
+  requestAnimationFrame(()=>{stage.style.opacity=1});scrollTo(0,0);
+});
+}
+</script>
+</body>
+</html>
